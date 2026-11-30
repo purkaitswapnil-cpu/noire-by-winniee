@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+Disallow: /checkout
+
+Sitemap: https://purkaitswapnil-cpu.github.io/noire-by-winniee/sitemap.xml
